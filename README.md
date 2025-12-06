@@ -149,8 +149,4 @@ ip scaner/
 
 **Version 2.1** - Dark Theme | No Dependencies
 
----
-
-Создано с ❤️ для macOS
-
 
